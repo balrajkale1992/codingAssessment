@@ -1,0 +1,6 @@
+target/
+data/
+.vscode/
+*.pdf
+.DS_Store
+*.log
